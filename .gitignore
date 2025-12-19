@@ -1,0 +1,7 @@
+node_modules/
+.env
+uploads/
+templates/output/
+templates/qr-code/
+*.log
+.DS_Store

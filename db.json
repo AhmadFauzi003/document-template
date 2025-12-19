@@ -1,0 +1,1470 @@
+{
+  "document_types": [
+    {
+      "id": "kkp",
+      "name": "KKP (Kerja Praktik)",
+      "signers_count": 1,
+      "template_path": "templates/kkp/kkp.docx",
+      "signers": [
+        {
+          "label": "Wakil Dekan I",
+          "default_name": "Dr. Ir. Ar. Irnawaty Idrus ST.,MT.,IPM., IAI",
+          "default_nip": "0928088206"
+        }
+      ]
+    },
+    {
+      "id": "persetujuan",
+      "name": "Persetujuan Hasil",
+      "signers_count": 3,
+      "template_path": "templates/persetujuan/persetujuan.docx",
+      "signers": [
+        {
+          "label": "Pembimbing 1",
+          "default_name": "Lukman, S.Kom., M.T.",
+          "default_nip": ""
+        },
+        {
+          "label": "Pembimbing 2",
+          "default_name": "Muhyiddin A M Hayat, S.Kom, M.T.",
+          "default_nip": ""
+        },
+        {
+          "label": "Ketua Program Studi",
+          "default_name": "Rizki Yusliana Bakti, S.T., M.T",
+          "default_nip": "1307 284"
+        }
+      ]
+    },
+    {
+      "id": "khs",
+      "name": "KHS (Kartu Hasil Studi)",
+      "signers_count": 2,
+      "template_path": "templates/khs/khs.docx",
+      "signers": [
+        {
+          "label": "Dosen Pembimbing Akademik",
+          "default_name": "Dr. Ir. Ar. Irnawaty Idrus ST.,MT.,IPM., IAI",
+          "default_nip": "0928088206"
+        },
+        {
+          "label": "Ketua Program Studi",
+          "default_name": "Rizki Yusliana Bakti, S.T., M.T",
+          "default_nip": "1307 284"
+        }
+      ]
+    }
+  ],
+  "signed_documents": [
+    {
+      "id": "b0dc86e1-a593-48bf-b56a-d3f71c6da8f4",
+      "filename": "kkp_1759393552391.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1759393552391.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Ir. Ar. Irnawaty Idrus ST.,MT.,IPM., IAI",
+          "signer_nip": "0928088206",
+          "signature": "6bb77ed3c1230be5728966838ff3ea65415ff718b79d3f8020611db1e4f9e73344bebab35234442d673422fc86a27050f0cd142880013b642d395b4490eb7101",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAOomuRLTWLWze+A5OwjtR9JOeNBl2vijd9gHYopW2J/w=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "0d899f04f84dbce6bb0285e3c704b7d1085c1ce0eb92b03540f45a84780cc6561404e365ac94df39d9dda291dc2ddb135cf99002cd4a62517e2de908fb4ad907",
+          "signed_at": "2025-10-02T08:25:52.264Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-02T08:25:52.402Z",
+      "verification_url": "http://localhost:8080/verify?id=b0dc86e1-a593-48bf-b56a-d3f71c6da8f4"
+    },
+    {
+      "id": "cf0a61b3-681a-41f4-b36e-0b1dc2ab342b",
+      "filename": "kkp_1759393605213.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1759393605213.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Ir. Ar. Irnawaty Idrus ST.,MT.,IPM., IAI",
+          "signer_nip": "0928088206",
+          "signature": "5f1a013214791c7ebf550d5a798ce0b3ed160c42959a8cb0233cd3268d11d6e9dc136736047dcf79c4b51f7d340d19805c84823174983e9ee947bdd26152410e",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA44z2b4f2eIUz7iOcbfd66vdVekbY11nWlknvhlH8RBI=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "27732c4fd1502d0b733fab662f05f829659aff7d8f31e47939f1c4a4bfd904b942edfced4136db1e8e8cfe221e987e0e1c788cbcb311ce5fc1e98b5831123ca1",
+          "signed_at": "2025-10-02T08:26:45.070Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-02T08:26:45.225Z",
+      "verification_url": "http://localhost:8080/verify?id=cf0a61b3-681a-41f4-b36e-0b1dc2ab342b"
+    },
+    {
+      "id": "9aa82ee4-349e-4ed8-81f3-8d10f7050b4a",
+      "filename": "kkp_1759393701998.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1759393701998.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Test User",
+          "signer_nip": "123456",
+          "signature": "266da1d60244eaed37e1a16fe8661da44b03bb0eb74a4ebbb4c9cd5de7c62f6dee12f381e73c62fcd0c82debe4592e87a1af2e076896de5bda3b824135dee708",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAtKkiK3vCW5DT2IrDTFHWfzYr9JpKj1q2exAvYWdBDDw=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "6d52751a1773beccc8aed31dd6d704f9c9fb5c5c86fff47f6fd1e488da1c615e9c0d35e5015e49c198368be8747e0fd9ea42f3a1a640bcb765c30bcdb98f08d6",
+          "signed_at": "2025-10-02T08:28:21.838Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "Test document",
+      "timestamp": "2025-10-02T08:28:22.016Z",
+      "verification_url": "http://localhost:8080/verify?id=9aa82ee4-349e-4ed8-81f3-8d10f7050b4a"
+    },
+    {
+      "id": "3cdf4630-77bc-4a08-a187-b0b7e7f1d380",
+      "filename": "kkp_1759393778759.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1759393778759.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Ir. Ar. Irnawaty Idrus ST.,MT.,IPM., IAI",
+          "signer_nip": "0928088206",
+          "signature": "5588332a7062ee634273056970719e7559d6f083397d98f862c50ed8b8b34a513d5983830843f00152afffd757d247f6606a8c17b2ee98fbb3bbd0e18acf8f07",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAowev88a5FY2FX/e9yZGs1QFBqJfVN2Uby/jFUvUYSeU=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "54988e748de02c0ea3abf3c299886c1e9045981f6bc4e45fb5c5e25cf7aa424438c3204e53e019b3653fcd140e0c4e5fb35ec3a8041ded87e1c2e5d5feb4307f",
+          "signed_at": "2025-10-02T08:29:38.675Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-02T08:29:38.766Z",
+      "verification_url": "http://localhost:8080/verify?id=3cdf4630-77bc-4a08-a187-b0b7e7f1d380"
+    },
+    {
+      "id": "2ed13010-1ea4-4f4c-82dd-73253563febc",
+      "filename": "persetujuan_1759393844962.docx",
+      "file_path": "/workspaces/documet-template/templates/output/persetujuan_1759393844962.docx",
+      "document_type": "persetujuan",
+      "document_name": "Persetujuan Hasil",
+      "signatures": [
+        {
+          "signer_name": "Lukman, S.Kom., M.T.",
+          "signer_nip": "a",
+          "signature": "514477ede6fecee1971484b4d9efb665e90d134e1e83e3c49a83a537e3b55fda83ef757f064d1f449c0ed1b3ad07f72a865d92debb6820523080bc1962323701",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAshmf8VvfIvAEL7oT4DJuAnLndI4WHMVZIj6wU5PHjl4=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "4143a67b44c5cfc8b6f6c71971a73de1f84efe4bd679d77f338d85ed3113c46613c988d837143a597055afddabbf07c6e363b55a2355d7a13cfdd270b8dcbe5a",
+          "signed_at": "2025-10-02T08:30:44.888Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        },
+        {
+          "signer_name": "Muhyiddin A M Hayat, S.Kom, M.T.",
+          "signer_nip": "a",
+          "signature": "75d7d5bb360206d58cd06561dcfe5220bf8f461a657619da94a86fa225962e6d82606abee5fb9fbee70a64877e579564e1b6b08e0534b9be42ec9e51e78d330c",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAmPl8xzYKUk7/PF3lEqblVUxCYpK2Y7RmLsYjeWJW8d4=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "36c877a97d500c5097113c533772c4b24c4a793ed197b6e7453bed277371cabc0ac8bf287175760b232b893da482062d5022c3e83e64e28153dcac5aae66ad4d",
+          "signed_at": "2025-10-02T08:30:44.919Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        },
+        {
+          "signer_name": "Rizki Yusliana Bakti, S.T., M.T",
+          "signer_nip": "1307 284",
+          "signature": "5d382b54fa58d4d73f4e2ba7d719efa493946bcc2a99b83f8f24a72b8d2d1bb9063d34464980b41e9d8b6380ce40a3dd8e18410c35a6d99017f6dbee39521902",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA87//DC0S4VMLcmQcmymLMPLlIhEC92pXmGpzr5SrMw4=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "128664e88d183ecec5d410dcc68fccfdd57de815c81650fe6fcf470682d82709ef4e35e4610807a113f4f9ea01b1bd09548ab8af651b3fd174f39a2d03c132e7",
+          "signed_at": "2025-10-02T08:30:44.931Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-02T08:30:44.964Z",
+      "verification_url": "http://localhost:8080/verify?id=2ed13010-1ea4-4f4c-82dd-73253563febc"
+    },
+    {
+      "id": "abe24418-8b91-4c38-bcf7-5818562ce020",
+      "filename": "persetujuan_1760345043963.docx",
+      "file_path": "/workspaces/documet-template/templates/output/persetujuan_1760345043963.docx",
+      "document_type": "persetujuan",
+      "document_name": "Persetujuan Hasil",
+      "signatures": [
+        {
+          "signer_name": "Dr. Pembimbing 1",
+          "signer_nip": "198801012020121001",
+          "signature": "5e51d3abd3382d821f1f84d0ebf214b60a38ee66db5e1f68073bd9a9ba51a358d72c91a8b366d99b470250d12a2913e2e171ed09ab2549b8c072ff0aebd44e0e",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAfbWV9h7vBhv04m6yNSlG03rFXDV4CyvVfSv9S72g8xc=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "e12e5d9e2260421dfb42c9c56330959a4d1198d407354cc63fab6ca788dc12dec420944fe4937fc35fa8979740f6b625cc984938f2ad77a531bcbf6d7dc1d2f9",
+          "signed_at": "2025-10-13T08:44:03.779Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        },
+        {
+          "signer_name": "Dr. Pembimbing 2",
+          "signer_nip": "198802012020121002",
+          "signature": "13efd7a912ceb6e7f7ac2855e1db5d173ff18455dfb8b9c73e7df09d286105ff964387491207b9610b637b7799cc1d62c7104604852dbb2ce2ba91473d3ebc04",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAyLvLOYQP497t/SybUn/1QgitLsxlqfl5To458TwjnAU=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "dbc19e5e9f2d44626e0566c653f0d7867d2bdb5b742057b711297f36bf375d2c05042fa6cae2114802ceca3a9025d943b66efda788934b578074f04d95e35939",
+          "signed_at": "2025-10-13T08:44:03.873Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        },
+        {
+          "signer_name": "Prof. Kaprodi",
+          "signer_nip": "198803012020121003",
+          "signature": "1eac6e8615909532255341edb735c678a0398d27ccff8fe4a47558c2d225460a026929e8fad302f082546136075d2d19c213442f982c0e8561e893b4733bd20e",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA12lgzDuB/ZeUhk8QR/7c0646GeWp+g2eAQvIASD1mIU=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "69de937bad1e8b9d9727a329cd905c2ed64326ad8ef5a4621fe69c4a21830a0a4fbe746f4ee29106b8fe21875dfedb955c23a8e46d781b414ebc5c3ff539f165",
+          "signed_at": "2025-10-13T08:44:03.892Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:03.966Z",
+      "verification_url": "http://localhost:8080/verify?id=abe24418-8b91-4c38-bcf7-5818562ce020"
+    },
+    {
+      "id": "26dfe98a-08c1-48eb-b69c-012bd44f0897",
+      "filename": "persetujuan_1760345044942.docx",
+      "file_path": "/workspaces/documet-template/templates/output/persetujuan_1760345044942.docx",
+      "document_type": "persetujuan",
+      "document_name": "Persetujuan Hasil",
+      "signatures": [
+        {
+          "signer_name": "Signer 1",
+          "signer_nip": "111",
+          "signature": "3479686cf07639cc4b1d3eb0af79c1dfd18782404513578b0a9163a3463e3ec238ea0d6577091c6347f2330adbe6a43d9e51e5b7a76b0c6641d1a9376416ff0e",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAu7Z95EfstS5BTKUfZUf/sJXVhlFXRHdYiZKICV89Zjc=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "c39300cadf711657b69740bca307bc5116fabd811443744ded2e1b7a8c3aca4ca8227362518ec523f2ef2be5c5e8dbcebba441040b1ba63368db423937cea1ea",
+          "signed_at": "2025-10-13T08:44:04.904Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:04.944Z",
+      "verification_url": "http://localhost:8080/verify?id=26dfe98a-08c1-48eb-b69c-012bd44f0897"
+    },
+    {
+      "id": "16750dcd-041c-468e-aec9-0e58b13e405b",
+      "filename": "kkp_1760345045765.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345045765.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Signer 1",
+          "signer_nip": "111",
+          "signature": "8eb0de65ce4d495060498d0272e73b4d3d9c84d404086252eb3225b4237315a34e09bdae634e2c3065a87fa6e1a36f394572a8b1e2dd59e3207c14a93889f906",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAn0wf9xBFKDRzp1FkZMoR+w9Qf6KRinID0R8Be7Mixbw=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "caefc0bff58bb7d0303586fedc3eeb1a710b1dbdc6d3d0debdf0d101e7660016b0ff9bde5e768a5e31701e461e7633b32ee926195d957fdd11f1e17922ce438b",
+          "signed_at": "2025-10-13T08:44:05.720Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        },
+        {
+          "signer_name": "Signer 2",
+          "signer_nip": "222",
+          "signature": "719491eb194b81c5ca7a702b840e56247dec0f6ae356c26d2e7841e61d1a00f5c29ac7b3219acbb5cb2c817c68a96c54030cc369aef39214a65a4a8c107dc204",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAYNofbMJl/f1uvN2OS3Ql4niG5YRY3cO60H1yuG2R9a4=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "0f34833346075558d457fd103aebd6759498de4845c2afe2d8299c67dbfccb4d07bb6374ac112b944ee349bafab700c063413a406d905e1692875fb63d810fc4",
+          "signed_at": "2025-10-13T08:44:05.732Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:05.769Z",
+      "verification_url": "http://localhost:8080/verify?id=16750dcd-041c-468e-aec9-0e58b13e405b"
+    },
+    {
+      "id": "db146537-daff-4b41-8006-56bd6fb16044",
+      "filename": "kkp_1760345045870.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345045870.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Verify Test",
+          "signer_nip": "999888777",
+          "signature": "ee8c45ab63ebb02755351f197f219c90ad2342422ea1d904df804f8707b0c5d9ff79fabb4c9e1a9f126c0fd758a944e8a3817a38a213baabfff5714247536a04",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAHmEWBPJEQ8OgEaCzznam1uGXhZWekAGQ7Si20sK/kUw=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "42e114cf1dfef7347fcb9ccd4b570fc06c1201099a43220ad5a95128eb9abce6fc442b4b97d4f4bd8cb88a98cb6817f0d42a07858623499e5f60b83ef5d142d4",
+          "signed_at": "2025-10-13T08:44:05.836Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:05.876Z",
+      "verification_url": "http://localhost:8080/verify?id=db146537-daff-4b41-8006-56bd6fb16044"
+    },
+    {
+      "id": "dd33342f-4cce-4f02-a9d5-f8432e36e0b2",
+      "filename": "kkp_1760345046729.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345046729.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Download Test",
+          "signer_nip": "123456",
+          "signature": "5d446b29b6f043fc946bfd5e6f0da388cf683bd2bff83e0e678860138f0f99267ded302dd173fd4ddbbcc96fc2ff8fad169e48ff43da564ea6efbc6e5b4fc30e",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEACElb85aOIRMJ/jdogN1hmS2V3du8sLdaqXWr5t90gLE=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "cdcbc40e3bef670434c10d0018c1ce121b1fe2eeaf66dcb213811bea4e765f356ee718008b8524798a845703094a4ff57713a6ba6f5c4364b1301b80eb674244",
+          "signed_at": "2025-10-13T08:44:06.694Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:06.735Z",
+      "verification_url": "http://localhost:8080/verify?id=dd33342f-4cce-4f02-a9d5-f8432e36e0b2"
+    },
+    {
+      "id": "79a3ab38-d06f-452d-beff-982f95b510b5",
+      "filename": "kkp_1760345046998.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345046998.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Concurrent 2",
+          "signer_nip": "100002",
+          "signature": "6d4bcd74a38822312513ce0ac23331ec6d8b0077762ff3596dd0b12266d55222e90e191e556f8ff7b32ec63920d0e4872f091868af61dba8b102b6fedc219809",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEApNnszyQAL0pfk6Pv4XVcycGarErpA6/G6sFlTt8dNR4=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "4f5a77c1c0954ec31a6d5359de6148a7fe0585c8046840e89e55dd9effcef2fef3abdd99e3cb62990e031d289449bf978800287c026260e313a0eadd730e2b71",
+          "signed_at": "2025-10-13T08:44:06.854Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:07.002Z",
+      "verification_url": "http://localhost:8080/verify?id=79a3ab38-d06f-452d-beff-982f95b510b5"
+    },
+    {
+      "id": "097788d5-a64a-4eb2-9400-84cdf6e066f2",
+      "filename": "kkp_1760345050837.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345050837.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. API Test",
+          "signer_nip": "123456789",
+          "signature": "aef0178ad639448d15b7cce86c0468c07b90d3374598ee922d7de531db8e6906bfc59f33307254c889892af1d5a45aa9788bc987c97ce9158224cd5d105f1100",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAEiiG8XhhaA1NTqXx0nV1NM2+ZFkTErQcrsQlA6dFelM=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "32474d4a2d051598749db35a8773cf058bdc7d762d013204a66d8f7d182ddd58313ff08291fea157a76a1017dd72e583d9d4c891dff372b519c27f22d6d50d74",
+          "signed_at": "2025-10-13T08:44:10.805Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:10.842Z",
+      "verification_url": "http://localhost:8080/verify?id=097788d5-a64a-4eb2-9400-84cdf6e066f2"
+    },
+    {
+      "id": "53f7ee99-4308-4a8e-86f9-efee5801ae8e",
+      "filename": "kkp_1760345051168.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345051168.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Test Verifier",
+          "signer_nip": "198901012020121099",
+          "signature": "e33da76652127f0485fd53e23e1cf468f7018525b10580c701ed6f76b449bb08cec7276ce5a3299e2aa6a45bcd3124495ae5b4ea61e7bbf32fd98c22b2e2fc0c",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAcqojsWQRKtaMkSYNil3IBzemTwp7jbG/tIVWtT3J2TE=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "4525660a4d8f4c3d6a8604b71480b19d6234e3c6ef0718518283fcdaaeb8029104c727a5ef5956c0ed9a8e8fd995b98063b7e3c0ec4e2918e971b847979ea4f7",
+          "signed_at": "2025-10-13T08:44:11.131Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "Test document for verification",
+      "timestamp": "2025-10-13T08:44:11.173Z",
+      "verification_url": "http://localhost:8080/verify?id=53f7ee99-4308-4a8e-86f9-efee5801ae8e"
+    },
+    {
+      "id": "e7f49da6-b10c-4d38-a0fd-13d215c94b49",
+      "filename": "kkp_1760345051842.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345051842.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Test Verifier",
+          "signer_nip": "198901012020121099",
+          "signature": "0632062f796199117211adc2abd6e756f5f52f0305e6ddfe26e199ea49f5ee9caec1bb0e41e4a997afaa80b76de25ae47f01ff550423ed51afadc4030607350b",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEACHz21cKhvrtL4mVanenAicMsptHaHa/vCG2HozPFJYY=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "465d6958d16aeb7080efef918407e389a4071e230b1789a17e70f72115eda8f3a08b23a4a795b837fbaf3574f5f790f9f598cf61bd3bb70885cbb7636c614428",
+          "signed_at": "2025-10-13T08:44:11.799Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "Test document for verification",
+      "timestamp": "2025-10-13T08:44:11.846Z",
+      "verification_url": "http://localhost:8080/verify?id=e7f49da6-b10c-4d38-a0fd-13d215c94b49"
+    },
+    {
+      "id": "8396acae-3730-4dc9-9227-3d52144f213e",
+      "filename": "kkp_1760345052153.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345052153.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Security Test",
+          "signer_nip": "111222333",
+          "signature": "266cc5a972bbf401bed13788ca70cab9721aadbd8b77be019679d0c4dec7001e4904a088539c3bc88e02961588a3da9a2f80eef2eb7447bec19ff948e164be08",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAEMzyAQ4ps3fWqeEeDDXlANbrD+kALgqaAZKdq1Y+Yv8=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "d08501b0520eeb484f6c8b4fe890548dc2f7a2af90d97f34d8b818d94ba27b51dde2f9aa42596f67a492107b951f940fa1ff541d1fe0d6fc6fb475d0a40e431f",
+          "signed_at": "2025-10-13T08:44:12.114Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:12.158Z",
+      "verification_url": "http://localhost:8080/verify?id=8396acae-3730-4dc9-9227-3d52144f213e"
+    },
+    {
+      "id": "8f1229f0-1884-4cf3-bfa9-f9f274baa3a0",
+      "filename": "kkp_1760345052795.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345052795.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Test 1",
+          "signer_nip": "111",
+          "signature": "b8973db8c255f6dc7618b523f236b5f86593a9761dbe97e38b628e9bcf8f85fb8ea5aea9928499364f1b67a4741364c973bcda8d31009252b610d75453816005",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAHxk+dg2/4DJbkJnQHoDwltOvV0MI1Jdb6zBfj1Ye5W8=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "b31f95494587f4630b2b82ba7109ad2b5c823e8f2fd14850c43d08a1274f4d2e8a2c7d03f8cabb7075a902d538aaf1782de810fe0c01983358f771283395ffba",
+          "signed_at": "2025-10-13T08:44:12.752Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:12.798Z",
+      "verification_url": "http://localhost:8080/verify?id=8f1229f0-1884-4cf3-bfa9-f9f274baa3a0"
+    },
+    {
+      "id": "b7b2f942-2601-478f-8136-0cca404b41c3",
+      "filename": "kkp_1760345052864.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345052864.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Test 2",
+          "signer_nip": "222",
+          "signature": "936b8d5e92185302ccb74b7972c58c829d4fca74100dc38d83e70ac5203b3ca3f73d854af93090bb57705569fa44f2f1ba014db3b1a2ca5d6ff91cb7f275ba0d",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEADvabtv9oXSF8ah5JntKdhFwbA2rjtC1MSEBfIHKldi8=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "c1505a404755e09d47e9cda470e3b6fbe3b46e970ca0bcdaf6262fd6adef6d91f588437d65b03a6e873eef395488b830a6f67dcac6390284c2aae723e976afe9",
+          "signed_at": "2025-10-13T08:44:12.810Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:12.867Z",
+      "verification_url": "http://localhost:8080/verify?id=b7b2f942-2601-478f-8136-0cca404b41c3"
+    },
+    {
+      "id": "62876f75-628f-4138-b8fb-f8dc1c8e0659",
+      "filename": "kkp_1760345053152.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345053152.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "<script>alert(\"XSS\")</script>",
+          "signer_nip": "123",
+          "signature": "de22beb2242abc5f72343bd2d85a697013a4172b60bd33f2729558d90fddf465521c0c81bf7447751ee512e84eccd90242a4fbc7f322e3496d9714eb9468390f",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAvVAsiXHqnMr/NbH+9ZRru32ifSAMe3BIrLWu2V/nKmw=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "d899d5f47517da87c33a76f3e3f602853bbd209b5c8895923e72c65982f7658d9fd236ee11f4bdeca2aeffb8a5679f87fa291ee398fb41663f4590d51292d1b8",
+          "signed_at": "2025-10-13T08:44:13.111Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:13.157Z",
+      "verification_url": "http://localhost:8080/verify?id=62876f75-628f-4138-b8fb-f8dc1c8e0659"
+    },
+    {
+      "id": "740a1cc9-504c-42fd-bda8-3d1c7bf87f5c",
+      "filename": "kkp_1760345053834.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345053834.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Test",
+          "signer_nip": "123",
+          "signature": "18630541aec60146afb7acb37e6e17465f85a3e8ad63696e085c3b25110b0ec1366bff139158ba6e98d91ed954398943e227f60ff78ea0268c0bbb6d5fd55d0c",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAkGFgsbx0OIndcCljgAiX/Jig6wbMHvlGM8hTjkdhJQs=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "bf1be423f3e784362d53a7cc106dabce53a5c88ddb46668bba1f91eb96424c7d3b459f058badcedab07515802124d1c024478259d627319be5b66afa0a1fd89e",
+          "signed_at": "2025-10-13T08:44:13.783Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:13.838Z",
+      "verification_url": "http://localhost:8080/verify?id=740a1cc9-504c-42fd-bda8-3d1c7bf87f5c"
+    },
+    {
+      "id": "0380144f-98e2-4fcc-8094-f96adfdfde18",
+      "filename": "kkp_1760345054077.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345054077.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "'; DROP TABLE signed_documents; --",
+          "signer_nip": "123",
+          "signature": "96df0c20344b386002a2d12ae138bbf9b6b178a7415d6e04a4a5a647e4c4c614961b6adba908221cad8f2eff8642d6392c643fee79560e316971f0f1b2f7fb04",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAdt4mjZb50lH5rFqegKTXjFnMkVC+rWZwUl/aI0y3OI4=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "a1b7670c5e6788e180c4786ff9d996287636d2fb689d0dc0edb17b8f00a3c26dd5bc5ab0a74450c00dfaed3a23f884cd87dfe2c991d7601efa9cd7b5958db2cf",
+          "signed_at": "2025-10-13T08:44:14.034Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:14.081Z",
+      "verification_url": "http://localhost:8080/verify?id=0380144f-98e2-4fcc-8094-f96adfdfde18"
+    },
+    {
+      "id": "fa7123b8-47bc-4a95-8fe7-ab75c5a6b0f6",
+      "filename": "kkp_1760345054150.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345054150.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Test",
+          "signer_nip": "",
+          "signature": "721275969629d36d080bd0fdc6ab23331ac405f47b4f85c4e0731312499713e0b5326e23a6bd0bc1dc8866bd78fd03413011cc29de4b4d211ffbac2f0ad0430c",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA3EBU5Kmjtv2b+uOMqALTfEYOn06gk/G+7wmdlgRdCMg=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "87c3335a3200e0f13d890abcff81a49bea3495e5e81c02ea68150a1fc27cc7a6a0a67a4329da086bcb396b671372e95ac1e2a60089b89308d80264aa90a6dd2e",
+          "signed_at": "2025-10-13T08:44:14.120Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:14.154Z",
+      "verification_url": "http://localhost:8080/verify?id=fa7123b8-47bc-4a95-8fe7-ab75c5a6b0f6"
+    },
+    {
+      "id": "f7e9b2a3-3f43-46c4-9774-48429f2efa4c",
+      "filename": "kkp_1760345054739.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345054739.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_nip": "123",
+          "signature": "13b8966362825c249aeb3d6e6a60fa6a66336c178135dab27ce89cea5f634b92e17a5910acd0540c3d390761014e89c93a34019bc44b5dbabdde8ac10981ce02",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAih2YgNAvYDOqVjfAclNxw/suFNdHEZPdNG1J6OVMQWk=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "c7646085421c2653a47000eac67a5291d207e0c6f34dca6126bff89a0a43e6eb39018a86d656a12a618412fdc18139f453d46f4a2af76c868865ebdf267637f0",
+          "signed_at": "2025-10-13T08:44:14.701Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:14.743Z",
+      "verification_url": "http://localhost:8080/verify?id=f7e9b2a3-3f43-46c4-9774-48429f2efa4c"
+    },
+    {
+      "id": "6dbaa69e-48be-4f9a-bc20-3395b48afb74",
+      "filename": "kkp_1760345055026.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345055026.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Performance Test",
+          "signer_nip": "123456",
+          "signature": "1bc3cfb9a3c5a96c0c85fc48f830a5a49e04b65e6fb5cf330f874d5ccb3c036ad2de877fdb8623e8dbbd95f4263f134306ab56af786e8a3f722339fcbeb0e706",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAURgwEmKtDK/GX3LZ0+vzAND8AsEHm/m5m51I/neWDfA=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "8508d78a0725fc8772b78d71ce44543591233a987f073e6682e45644f7dfcd4d69842814d6cf18001d49d08c0ffda934fadaaea31286ae1fd343b8017892acab",
+          "signed_at": "2025-10-13T08:44:14.989Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:15.031Z",
+      "verification_url": "http://localhost:8080/verify?id=6dbaa69e-48be-4f9a-bc20-3395b48afb74"
+    },
+    {
+      "id": "11047b30-5be0-4141-964e-4b40fc7c758f",
+      "filename": "kkp_1760345055642.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345055642.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Test",
+          "signer_nip": "123",
+          "signature": "4195218e382fbabe1a664bd69bc1c3fe19c5f6c37e3e26556610b88829b8ad4ae4fa133724b3d27c75dc26063f8027b86a69babe4f6bea21b8b0d7e8d2336a03",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEARlNHsPPCkGu92MCotBPrTmYe3bQjVwp+gb87JCwe7MQ=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "29154df6b595a3394976cbc83a636aadc0bb3a2c595f2be9a733b7c7a4ae392161210f6d5a2eed3e61a1e0976b611a325cdbb54160ab2e94afd07c49f2884aab",
+          "signed_at": "2025-10-13T08:44:15.606Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:15.645Z",
+      "verification_url": "http://localhost:8080/verify?id=11047b30-5be0-4141-964e-4b40fc7c758f"
+    },
+    {
+      "id": "6bb0a8aa-50d5-4e93-a33b-d648d21d62a5",
+      "filename": "kkp_1760345056727.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345056727.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. API Test Kaprodi",
+          "signer_nip": "198901012020121001",
+          "signature": "5657367a9ae80ecd22039d6e3e93b1f3ddc7c3cd695fe504edd26a3d979eb19969941a79e01a48797e9684dda5e2ac1208964b0bd76e2f680d280d16d486a106",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAO8cQz1hzz8OPXocpLcp3KtRy7xXJBkERHoSxMFA4IgA=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "f154a1d166e0c05a5b7529ac605010bb79706dcc527308dc97d8d9b73b1751773083d9caa1a34aa5e2f0e947e0539cae17cca37249aabd07df1b851b8159a5d1",
+          "signed_at": "2025-10-13T08:44:16.689Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "Test document generated via API",
+      "timestamp": "2025-10-13T08:44:16.730Z",
+      "verification_url": "http://localhost:8080/verify?id=6bb0a8aa-50d5-4e93-a33b-d648d21d62a5"
+    },
+    {
+      "id": "c13a583a-9760-4a0e-8ff3-a0df42abbc40",
+      "filename": "persetujuan_1760345057429.docx",
+      "file_path": "/workspaces/documet-template/templates/output/persetujuan_1760345057429.docx",
+      "document_type": "persetujuan",
+      "document_name": "Persetujuan Hasil",
+      "signatures": [
+        {
+          "signer_name": "Dr. Pembimbing 1",
+          "signer_nip": "198801012020121001",
+          "signature": "aa932644804fe23d16bfa696de748b0e9b58229930a2359429aaef018c47ab2f4aa34a7c05ba2f5eb392ddafca958cfb2f847664bb48b8e31ce300784a14bb09",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAyUQgFbn3pYVdWVkIIU3+mU11wTmbeuq4o/QtVRnwqdg=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "75f922ee6f8ba61402f9845a293cbafe2598fa77d5d6ba0e897f03baea3f2c9bfe59688a3a35198c3ca0a17c1ee5f0b6c0327edfbc5af010c37f7d923c13098d",
+          "signed_at": "2025-10-13T08:44:17.347Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        },
+        {
+          "signer_name": "Dr. Pembimbing 2",
+          "signer_nip": "198802012020121002",
+          "signature": "5be259dbd7eff62ea7a590ceb4b6b66f0dc4f581e80f2f30769a16bb0a8f909011a03c58f759b784c39bd97f6df325b4f0c529acd3c5bcec12b19884dc146301",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAKPaFAsVOepp3Hn/ELHncGzSx+HfleJIbfkxLJAbk+r8=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "2548aef88d119682b22f2382164e01c3ce8e5b156d83a9505741029fbfc3ad4375daf9dbdccaf20763186f98627d755bb1851caf4dad987cd1dff1eacc274295",
+          "signed_at": "2025-10-13T08:44:17.363Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        },
+        {
+          "signer_name": "Prof. Kaprodi",
+          "signer_nip": "198803012020121003",
+          "signature": "08e24abd5359541cd74b3873b5bb9d0036556ee84c2368df0430956f093a28cede9b8367dfd8fa0f36db884f8494d76177d998a06e4955611d2c2bf5ba292a07",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAv4APLvwBwRnUF5hGsgTg39EDTBbjpcH5S/shW1NJrMc=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "bae5e6bb3e0dbca4a4686945395b6f2af8b2f4de234f737ce48c171438ae5a496c3d0f9909319bdb566679adef536979ee0495d7c386d89007c82d7f2dc48e0a",
+          "signed_at": "2025-10-13T08:44:17.389Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:17.431Z",
+      "verification_url": "http://localhost:8080/verify?id=c13a583a-9760-4a0e-8ff3-a0df42abbc40"
+    },
+    {
+      "id": "54bc7ed2-6152-4c4f-8bf2-de6ba0959e22",
+      "filename": "persetujuan_1760345058321.docx",
+      "file_path": "/workspaces/documet-template/templates/output/persetujuan_1760345058321.docx",
+      "document_type": "persetujuan",
+      "document_name": "Persetujuan Hasil",
+      "signatures": [
+        {
+          "signer_name": "Signer 1",
+          "signer_nip": "111",
+          "signature": "721500ee9bd451daa393e687b8d19d4a7708dcde298f034839fa3cce8a22b9c03a9a7e41669147c549c365399e09f6e7a47db7bd1eba12176ffc219c1c8f5607",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAsiUsWnbRBsxZTqYByAOrnHZDQq/bJhdvDQDU0BIeEeg=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "af4afc9a48781ec41b58fc51991c8f86936ca99290072d02a19e93a89a68711cd595845aff7110fd13de183178174a843bd01cf313f6f011d6e3995e3d52cb58",
+          "signed_at": "2025-10-13T08:44:18.296Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:18.323Z",
+      "verification_url": "http://localhost:8080/verify?id=54bc7ed2-6152-4c4f-8bf2-de6ba0959e22"
+    },
+    {
+      "id": "a6ebdf57-42cb-4c12-a7db-11c01f929e0b",
+      "filename": "kkp_1760345058474.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345058474.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Signer 1",
+          "signer_nip": "111",
+          "signature": "85bfd83d41ada1fa0bc5d55cab9573b5549d8a9387d6b117fe7726be8403c54b55085e862d3a74ea80c85f640c425db961bf7e2249dc65d83717bf06cdcb6705",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAfnMWcIp2nn5gN2Fx5qLA9W2BrueqLg8aP3RaEUC+ZqA=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "42016d8c468a9ef4b6c39ee969253719877d9c158e8963705f25d1635e9a6e5e365c21c527bd86fd2b47c7a2dc6d4a2db1900c07c88d69d21e028fb5017d76f6",
+          "signed_at": "2025-10-13T08:44:18.423Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        },
+        {
+          "signer_name": "Signer 2",
+          "signer_nip": "222",
+          "signature": "5fb3ff73106302bed4c2c1dfaa35f18fa833052104d909c76dda1109abd3ad85ff1b180c57a62e60a3801b780b819fca7b7688f6247e7dcd7691ce73ddabc908",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAC+7ejw1BXv2w3gtTFbwvDV91qUdx9gg/dT6gBtQjUD0=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "53a3e61b9ed193d0b4dce2010fa89bfca46747b162048b9fe8bd31bdcc6b24d30ddd85218c67ee2ded139352732803f9a6eb1b78865be4df68c90b2b59674480",
+          "signed_at": "2025-10-13T08:44:18.435Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:18.478Z",
+      "verification_url": "http://localhost:8080/verify?id=a6ebdf57-42cb-4c12-a7db-11c01f929e0b"
+    },
+    {
+      "id": "5899f747-5f6c-4592-9832-d3c952993318",
+      "filename": "kkp_1760345059217.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345059217.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Verify Test",
+          "signer_nip": "999888777",
+          "signature": "d9e3cd4bd6225753d176e3370cd1e696bb87325aba1adc29b3933fa3327c150719e7221817ac1cba6a8295c65f5929e40d87ce91e19c302ebd59f8f5d0766709",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA+GlSXd+aVio+EjHAock0zlmW7ucaOpH2B3HR8JMeT0s=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "ee7fb072b8b9b9bb333628e4730ecb4081ccf4bc206e3f18ea294212cefb30dc7ee88df939cdb2faa4e89fa4d8948126fe8b741f222a4b97041ddb70026933df",
+          "signed_at": "2025-10-13T08:44:19.181Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:19.221Z",
+      "verification_url": "http://localhost:8080/verify?id=5899f747-5f6c-4592-9832-d3c952993318"
+    },
+    {
+      "id": "28f238c3-5ce6-4624-ab29-d6fa6944bcfe",
+      "filename": "kkp_1760345059375.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345059375.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Download Test",
+          "signer_nip": "123456",
+          "signature": "7d9d644db6e63cddfce353ff443cecb71032bcb682408526cbb65c341e41ad80da568262141cadffbce8274c3baba442de0462f0a00ab80b4a449767039acf05",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAK4FZkJutdtiI321cBC6qZFBGzE6qsZ6bPN/MLD7HfT8=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "c5375774f32e4564084e9e2c36146402604f89b5c3f6df03976214ebcca38b76a0224e73104c79fbbb3d4890ac8fff2f0aa09b466935484dc34df6119046d686",
+          "signed_at": "2025-10-13T08:44:19.325Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:19.379Z",
+      "verification_url": "http://localhost:8080/verify?id=28f238c3-5ce6-4624-ab29-d6fa6944bcfe"
+    },
+    {
+      "id": "c5116e3d-78fc-4386-a02c-955081e52d23",
+      "filename": "kkp_1760345060236.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345060236.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Concurrent 1",
+          "signer_nip": "100001",
+          "signature": "ba165dd6b93bd081cea00b65629412f0dc66bed1f22b5136b0f99fe60d566b2178f3af6ecaad667a017109d566e610a396bb6e059379aca93b6c14d020d19703",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAlVgzwmFAlfTRKYFwk+lpkf3fRrwm3/9ZMyJBPcEZC+8=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "e66e947fc12c815146d5c5915d69df9b4fdec21fd31f4f4b3f10428e74fffcc8039094467cb310215e76366316dbd9f356abb9fc54781418c4c1cb94a753ddde",
+          "signed_at": "2025-10-13T08:44:20.066Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:20.241Z",
+      "verification_url": "http://localhost:8080/verify?id=c5116e3d-78fc-4386-a02c-955081e52d23"
+    },
+    {
+      "id": "b404dca9-a4b6-44f5-b2cc-f681ddcfc525",
+      "filename": "kkp_1760345063734.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345063734.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. API Test",
+          "signer_nip": "123456789",
+          "signature": "662fd56e40ce8958bc996a0e4dbd748f428dd4aa9104b56a92bc9a7d345c23204ea8a7875a97276f28481eba7a8c9a222e77937fd047c19500eead69f127b201",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAvcdK22KaWToVbCXu2KGwZA6L40ccj2qU6+B2PkUOV10=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "709f49e3495ac637e9f726b44135a8c3313b0a6b7a5eca7601d1bf054f6d73266a686d3c747a986c013a7114a727ac18892558e7994a15f32ce85a6a7728bc6c",
+          "signed_at": "2025-10-13T08:44:23.709Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:23.737Z",
+      "verification_url": "http://localhost:8080/verify?id=b404dca9-a4b6-44f5-b2cc-f681ddcfc525"
+    },
+    {
+      "id": "afb0d15a-fb04-4c58-9e3b-124cc5fd5d51",
+      "filename": "kkp_1760345064483.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345064483.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Test Verifier",
+          "signer_nip": "198901012020121099",
+          "signature": "bd19eb4dfd60080d5cf00ccc255a6bdfc11cd5183e2eade5fcd0a2dee5b955ae1e767370ba08884d18290bb07a32bcb63ebbc455e25e3e8e93029d2e952df30c",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA5MZ45eh17Yno3rILvubE7RwHkauptK82J05L7s0Dty4=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "5d7a35bad7379de61c9bd80b5414a25c578b433a56c18214bc1d11e8de6803f34a5c08255213f56a96bf3fa67921eb443d902d2b0c6b853ae8f84e2b3c83cb12",
+          "signed_at": "2025-10-13T08:44:24.461Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "Test document for verification",
+      "timestamp": "2025-10-13T08:44:24.487Z",
+      "verification_url": "http://localhost:8080/verify?id=afb0d15a-fb04-4c58-9e3b-124cc5fd5d51"
+    },
+    {
+      "id": "6bcf4c43-5cb7-4b45-92cc-c90b81635ed2",
+      "filename": "kkp_1760345064612.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345064612.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Test Verifier",
+          "signer_nip": "198901012020121099",
+          "signature": "08f4c63558dbd9c4d66f4949827a188c9a478813f3c20d7879cdd6a3b5ca632588b501edf2ca079087461807e3ebac06bf57a61b93125869a40d975f6db28504",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAbrLFd9vTSeixt3xDtq7iWXHxim7/B9M4h4cg8+JOMO8=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "2fe1618e86b5fb0f5749f4b3af39adcd5f29cbf581af7e156da4f719ef57cf8d15f4deea00d5f52ff8d2f8e98ebc1204bc6391ce13144a8db5f349839610da42",
+          "signed_at": "2025-10-13T08:44:24.571Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "Test document for verification",
+      "timestamp": "2025-10-13T08:44:24.617Z",
+      "verification_url": "http://localhost:8080/verify?id=6bcf4c43-5cb7-4b45-92cc-c90b81635ed2"
+    },
+    {
+      "id": "0cdd345a-dce1-4596-a24c-e546e8c4a320",
+      "filename": "kkp_1760345065382.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345065382.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Security Test",
+          "signer_nip": "111222333",
+          "signature": "9c343ba9fbfdd0f617912d8320f49325aa125787efe9c4f3473a270bbd9d26118ed7810c73450824e36f13134cc789b7b7641891ec3cc1bf06b57a4cbd854c0c",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAhv6eBHph6Yyb2vyQEikp98+XTM41HkOwB4kN5EGWce4=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "f9ad9f7df1c2d93127b08a311e179dea15292f40283b9a5bd54e3bb7cc05b18cd9f4b8c790d63cd8b36633ac6172c391c17d30d5f68a2ecfa025f7bfd0f6d8d2",
+          "signed_at": "2025-10-13T08:44:25.352Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:25.385Z",
+      "verification_url": "http://localhost:8080/verify?id=0cdd345a-dce1-4596-a24c-e546e8c4a320"
+    },
+    {
+      "id": "e7726df2-7bb3-4e8f-b04c-2f486d7d5680",
+      "filename": "kkp_1760345065520.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345065520.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Test 1",
+          "signer_nip": "111",
+          "signature": "3964660c10e83a4ea39fcb9cc6c2642ec3193400562173585f6440142b187d61e0d1145fd8c9816e8a20c4be9b0409fc455e090865096f2f46ed8f3a4e6f3b0a",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAhrG/5evoE+obhvj61jlZQ1p1Xq5E4eX1UsyvVdWFIWw=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "805cabb1f4fe1c4b42d1200508693b2748dfbb83b963335c51374b2b71bee5ec418def2b1aec0a1f676a085badf1a75770e81a8f3efe721360c296a3194ca5f9",
+          "signed_at": "2025-10-13T08:44:25.475Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:25.523Z",
+      "verification_url": "http://localhost:8080/verify?id=e7726df2-7bb3-4e8f-b04c-2f486d7d5680"
+    },
+    {
+      "id": "f48b7955-8622-4993-8965-4c19f94ccc80",
+      "filename": "kkp_1760345065571.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345065571.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Test 2",
+          "signer_nip": "222",
+          "signature": "b658d593a1cb98dd5e665f8725a125c58ad4df93272a129b0caac8bd020b5eda734b22345014b95792ca9c4c024d7cf85f6019303f991938f6db0c3aaa28ca0f",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAmK3Nxu2yKp5kiOQOTX1fsC8aWA64Ua+RlO2gFLq5ZXU=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "8654a4ae8994675f78e2a02f95797ab345711d4e3d3a7e3ecd2c71dc09e59611b9c8aad56c27f017bd387f3179c4de932afe0e5e2d3a18e7398286b011dd37e2",
+          "signed_at": "2025-10-13T08:44:25.539Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:25.575Z",
+      "verification_url": "http://localhost:8080/verify?id=f48b7955-8622-4993-8965-4c19f94ccc80"
+    },
+    {
+      "id": "526070ca-7793-46ac-9ec3-ae37b3901a0f",
+      "filename": "kkp_1760345066263.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345066263.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "<script>alert(\"XSS\")</script>",
+          "signer_nip": "123",
+          "signature": "c14246f0d431f3953b914ffed0d7caaadf6d9ad0250f5f29e8c40c70ed8dc6e10b56e257e7bea973e7e43963489fb8f493b5292a917d8d7742bca4b6a3eb6e03",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAocDkQfSy5Qxxptv6OpnySZ6ahXfvxzlnzPtsjfjSsZQ=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "d30e8c9dc7a154648f637af6835defd829a05a3e650ea320b69522067f1e1324db5d3653fd535bdedfda43d4a0348d569e997dc4837128e079f60447639d22ac",
+          "signed_at": "2025-10-13T08:44:26.230Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:26.268Z",
+      "verification_url": "http://localhost:8080/verify?id=526070ca-7793-46ac-9ec3-ae37b3901a0f"
+    },
+    {
+      "id": "d4f6e94f-852c-4334-9e7a-8ffb33b276d1",
+      "filename": "kkp_1760345066425.docx",
+      "file_path": "/workspaces/documet-template/templates/output/kkp_1760345066425.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Test",
+          "signer_nip": "123",
+          "signature": "2f3b75ee6ff261fe8f7aa99d9cf9a358b6017def119c1744d77b6dfe71b3e7767a523dd1ab230f162d901243c9bb26f7eaec5ce2cbc8af4957b3bb0926733e0a",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAbsIo5Etc85xSNuxcE3bWAGCzNs2Hrx42ejnEsJJX7Ww=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "bef637bf1578468bed3871a89cfa4a731c92c6048d463f0e07b9ce720b19a55ac39f353b7797832aa2fc2404c839aa0a359de91dae8193eb192349d575c72d2d",
+          "signed_at": "2025-10-13T08:44:26.393Z",
+          "qr_code_path": "/workspaces/documet-template/templates/qr-code/qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T08:44:26.430Z",
+      "verification_url": "http://localhost:8080/verify?id=d4f6e94f-852c-4334-9e7a-8ffb33b276d1"
+    },
+    {
+      "id": "0da93c9f-0f05-4776-a15b-d4dcb56a7901",
+      "filename": "persetujuan_1760357259915.docx",
+      "file_path": "E:\\Kripsi program\\documet-template-local\\templates\\output\\persetujuan_1760357259915.docx",
+      "document_type": "persetujuan",
+      "document_name": "Persetujuan Hasil",
+      "signatures": [
+        {
+          "signer_name": "Lukman, S.Kom., M.T.",
+          "signer_nip": "12345",
+          "signature": "ca3e2a150a651469dff1a7083fbf301d0aa9775cef59d5ae41683f2116dc235a1de6fbc3f9da60725eac7a91e7feb8030ac459cba70d6ce59ff8fbe57cfdab08",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA30SOG06S8cl1jfgTwm5ZHJgnzZeyp3D6MzXqUh1pbDI=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "0ed3d38ec5afc75074f3b491353bc8936a82450b8f3480ebfb2c3a9bd27ca67f98f1d416dbd14960ebfa45cad5279682bb2393c89a46beace4a32dbb1aaaefdb",
+          "signed_at": "2025-10-13T12:07:38.955Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        },
+        {
+          "signer_name": "Muhyiddin A M Hayat, S.Kom, M.T.",
+          "signer_nip": "6789",
+          "signature": "c9a884f76a20292a41ad6b6f2d26176d82bc38d4296d97c3d17fbec928f315e5c60cd23d0b938dcb6b9bbc780a16929ce143307db70ca1b0ce97abd4cc8a6a09",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA8c4Kcw13t3OLiGH91zg6hekq6Mv8oCwAb2pCNve8A9k=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "7df03cca51a117a82d4b4bc640391c260d2c8e195aa2cf58802d49ed94f0965ad9da42542987e8b0f0d4ef8c3b499e4f322c2654940c19c175a1c0442235491c",
+          "signed_at": "2025-10-13T12:07:39.384Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        },
+        {
+          "signer_name": "Rizki Yusliana Bakti, S.T., M.T",
+          "signer_nip": "1307 284",
+          "signature": "2fadafcaccea1d82a5145ffe86ce9d27cf58e7b8f46f3841ce2f04be4f46bbcd7c42574d6e8b4dc73a2ea488b562ee80459943e1eb200be459e0c0e36da1cc01",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAwusDJf5uO+Uyd0jMaOJz4bYw6gx0Sve0uv6m7C0/Xjg=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "12b859f23533d6eb5598f940b5e11fb06c6aedfd8cf36841bf0990f1a2365d6a3cfec719174d7cd511cf2a63148cd260bd9b5fb402c42ab2af9ec7847686e55f",
+          "signed_at": "2025-10-13T12:07:39.479Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T12:07:39.952Z",
+      "verification_url": "http://localhost:8080/verify?id=0da93c9f-0f05-4776-a15b-d4dcb56a7901"
+    },
+    {
+      "id": "e2d71fc8-3bbd-4666-bb44-0623b6679263",
+      "filename": "khs_1760357475328.docx",
+      "file_path": "E:\\Kripsi program\\documet-template-local\\templates\\output\\khs_1760357475328.docx",
+      "document_type": "khs",
+      "document_name": "KHS (Kartu Hasil Studi)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Ir. Ar. Irnawaty Idrus ST.,MT.,IPM., IAI",
+          "signer_nip": "0928088206",
+          "signature": "26ec4c2dcf1dd1e8e429060e7d4191468bdb9a9758eae689b3f0203e5aa73ba4f46b9081759cd6c119ad0bbe30425b96e86df2b01423babc8595125a3305d209",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAxiGtVZsgmZsiI0ZFhadjrFQ/fQicDlPvmzhjgulHFi8=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "7fd1141fcbf0edf017f3b1960d7a48019a5b298ca610d76ba01baddc2dcaca8a627d3b421cbb763835ca4f309c3d24713decd27885413fb812f7a8a2aff5c619",
+          "signed_at": "2025-10-13T12:11:14.797Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        },
+        {
+          "signer_name": "Rizki Yusliana Bakti, S.T., M.T",
+          "signer_nip": "1307 284",
+          "signature": "76fa5faf736d79ff1b84ebc4d7ed50133454a03fbc7932c0c0ae44ac5142957db73e3418cf57a1a3ec60dc957aebbe31d3e4f843b11a081770cd4eb7be236a0e",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAimKS6l/qEaNv8a7TkFrPnYEC2L2QkHV4TK336mmXTdo=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "776813c0dc09201a2015f0eb7a07edec4f7be73c7a534fe7f25e8322ff900bd0a81e2e82e0277d4e661ab6e98242e929f3b6fc747c502c4039cb57d879e71768",
+          "signed_at": "2025-10-13T12:11:15.045Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T12:11:15.343Z",
+      "verification_url": "http://localhost:8080/verify?id=e2d71fc8-3bbd-4666-bb44-0623b6679263"
+    },
+    {
+      "id": "79a05289-6204-4557-91de-b74f1d8a351b",
+      "filename": "kkp_1760357623093.docx",
+      "file_path": "E:\\Kripsi program\\documet-template-local\\templates\\output\\kkp_1760357623093.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Ir. Ar. Irnawaty Idrus ST.,MT.,IPM., IAI",
+          "signer_nip": "0928088206",
+          "signature": "808970e5518d7a0a5baf67fa4f2f573e43385bd1ec0958a118a5bfd605cfe1bb9494b53891af18598eaa0b0c92d04b56d6ce65e67cc224281ec603332e1d0800",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAbbOEgGzKVetOtDpjliHv9MG+GSYguWaOifmPt7/34/g=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "e1e7e4dc088d9c43e8831368698404cbf640236c89d926952c86691e2294aa5331bf402deb8366c9defd1f23c639f49f2ca392244901e04cba83d7e3e9f37a52",
+          "signed_at": "2025-10-13T12:13:42.910Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-13T12:13:43.143Z",
+      "verification_url": "http://localhost:8080/verify?id=79a05289-6204-4557-91de-b74f1d8a351b"
+    },
+    {
+      "id": "3798c13f-d109-4f69-9a9b-95e7e8e0dc82",
+      "filename": "khs_1760423945095.docx",
+      "file_path": "E:\\Kripsi program\\documet-template-local\\templates\\output\\khs_1760423945095.docx",
+      "document_type": "khs",
+      "document_name": "KHS (Kartu Hasil Studi)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Ir. Ar. Irnawaty Idrus ST.,MT.,IPM., IAI",
+          "signer_nip": "0928088206",
+          "signature": "387e3731ac0f8a33e07321bf6c59ffb213ee7a4b1b95c4cb46d12f67bc187d6549a3943cb11debf95b09ea15d869165b0880ef77c9c976257cc97d0f9607720f",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAc3caP7ok1/QEMoVzEEWxWzwc3ld/EbhJRcV0hz18oQo=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "d22e3f236e4671b6c8b8df718b9cb7677e4d141d0006381571b17f20898f151e75352f2f807fb4d88975bd1ec30d5d0e83cbf1f00fac686a8c5cdf3d9353ef77",
+          "signed_at": "2025-10-14T06:39:04.302Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        },
+        {
+          "signer_name": "Rizki Yusliana Bakti, S.T., M.T",
+          "signer_nip": "1307 284",
+          "signature": "248ef70eecc5bf21a552e8736c5df68520e7351a3a26e3200453c0cab5321d19c4f1568fb2ef17eb95e04423dc34eaf03f6f9c31e57882ae65659aa45424e102",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAHg+8FM2pi11jzAksWn1xXOORNWqnaV9jbfs8orfN8Vc=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "8321339ad16dd3dfec0d55523ea3f48907a3e9184933f673f5da795f7e8a7663666fc5d831dc7bea46c776987cac1c0f5982ca2bc3802045507722f6ea98069a",
+          "signed_at": "2025-10-14T06:39:04.552Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-14T06:39:05.134Z",
+      "verification_url": "http://localhost:8080/verify?id=3798c13f-d109-4f69-9a9b-95e7e8e0dc82"
+    },
+    {
+      "id": "3df2e4e6-3ae4-435e-8818-2cb14766409e",
+      "filename": "persetujuan_1760428213801.docx",
+      "file_path": "E:\\Kripsi program\\documet-template-local\\templates\\output\\persetujuan_1760428213801.docx",
+      "document_type": "persetujuan",
+      "document_name": "Persetujuan Hasil",
+      "signatures": [
+        {
+          "signer_name": "Lukman, S.Kom., M.T.",
+          "signer_nip": "1234",
+          "signature": "0b1beb857c0f9ba5056fffcce8eebb502f554c7b77a403d982b4613d602b6dd90c606c29e1d8456eb28c375f670d5d11e479b14efa6c89e87281ae8b9d0f8b03",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAvN7SLb+UYPZNL+dupKUmC8VxKpMvoXzLlLQlSMnKGHk=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "3c44e3d748087eb725406d6a95cb2cff7a4ace2ab4225d2b5b65f5961fb99e7b5d606aeca5f1434d464b4241c945730a052d6f20d2286b8faefae463b9f1328d",
+          "signed_at": "2025-10-14T07:50:13.370Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        },
+        {
+          "signer_name": "Muhyiddin A M Hayat, S.Kom, M.T.",
+          "signer_nip": "4567",
+          "signature": "d9a63eae884355fd714a38133f22f713d7e2cadafa7bd133422584bbafebeb8aad082010e1c270e81e9fafec5d834f1200ad8961eec11fa9bfda3e1dc60bf10b",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA2LbbNZWMJWh0GsUJQsJIvuwjtA31HNQzcFnNy0zLISE=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "1e746d27902b8f445d92c7dcf20627b4ddbb078bf968e2e75e27922d4ab087085ad9711cb6148c4ac9aa49d81259ec52a3b7720749353e7c7a4302d58ff3a781",
+          "signed_at": "2025-10-14T07:50:13.519Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        },
+        {
+          "signer_name": "Rizki Yusliana Bakti, S.T., M.T",
+          "signer_nip": "1307 284",
+          "signature": "3a7c37f9a19ee2b62200788a43a5db983d53a50db3497434918aaad12eea23802f58e1613be97b5ddbf5871babad4fb247288460e8c1598dd1e59a5521e6fb03",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAOc2MShdBreptA9AzzbubI078lcCy96wf945r3MOJSVg=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "4689f215832112c4f9777746f9ba505c721aa82ce49202a88ffd0205be9d2eb510b954cb86ec61b32781fa4fbfa2c48b8a983ba9ca3239c4d7772c5e07cc7069",
+          "signed_at": "2025-10-14T07:50:13.586Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-14T07:50:13.830Z",
+      "verification_url": "http://localhost:8080/verify?id=3df2e4e6-3ae4-435e-8818-2cb14766409e"
+    },
+    {
+      "id": "cb6febe2-100e-41e0-91bc-37580bd922d9",
+      "filename": "persetujuan_1760604111385.docx",
+      "file_path": "E:\\Kripsi program\\documet-template-local\\templates\\output\\persetujuan_1760604111385.docx",
+      "document_type": "persetujuan",
+      "document_name": "Persetujuan Hasil",
+      "signatures": [
+        {
+          "signer_name": "Lukman, S.Kom., M.T.",
+          "signer_nip": "1234",
+          "signature": "b21af3df64d251337ba092eea50b0082d940486fdd8fdc8a2760eec549dfa3d78428b245221d4e9356c16fa28012482171d540921dd77ffc7d87dbe0317b7502",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAfXVINTrlS1h0gW3a2+E+jzl1B+4nJBWVrvmMTZSl1VI=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "3ff319460686ec0f9e047755f1daa0fd39f02f03a16c622358bddec6aa052fc567152953bfbbb186f255361df23b80006368e447b85039314a1c8d90266bce36",
+          "signed_at": "2025-10-16T08:41:50.857Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        },
+        {
+          "signer_name": "Muhyiddin A M Hayat, S.Kom, M.T.",
+          "signer_nip": "567",
+          "signature": "fa0b49cbda8ac243afbeaecea7500a4e2439a46f1fd068847e01e5463ce60d283920756659196d5432d1b9a44aa80bd90192203abe0c46005e8f5bfee7022409",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA3eWBLiooYo5/SFX0bV1CGy1vnLmzWKV3HTRZgCJQE28=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "04e93dcaca7de5065f247e1c22dd58fc46069c1b82af1bcc547749f1c843020eb96bd5a62a8466c4758824f90ce15ff2a3908b77da909f8da69e4970a5eb835c",
+          "signed_at": "2025-10-16T08:41:51.105Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        },
+        {
+          "signer_name": "Rizki Yusliana Bakti, S.T., M.T",
+          "signer_nip": "1307 284",
+          "signature": "5cae2823645ce4d90086db71cd2b2b081707cc18a2f202f31901e78366fb9d390c04016291bfdaf728564899de7601f2427e7a6ad6f967b01e9f83f1babe850c",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAtfl1hoa/hZ3/F+sqtA7+vMnTESHvekEaLLXokHB1kqI=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "4ca6642e5b1985b2f72f676ad90ebcd84c9405cb712cf825fe564fa2032effc31da61fc9a75d98ac71cbff2bbda452588163c57a51e6af7e4a9f8ccd0f4b36c1",
+          "signed_at": "2025-10-16T08:41:51.175Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-16T08:41:51.409Z",
+      "verification_url": "http://localhost:8080/verify?id=cb6febe2-100e-41e0-91bc-37580bd922d9"
+    },
+    {
+      "id": "e7aa9303-ecd7-4a76-8aff-d3475577436f",
+      "filename": "kkp_1761811385301.docx",
+      "file_path": "E:\\Kripsi program\\documet-template-local\\templates\\output\\kkp_1761811385301.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Ir. Ar. Irnawaty Idrus ST.,MT.,IPM., IAI",
+          "signer_nip": "0928088206",
+          "signature": "dc5cf082f47878fb5c8c6a1c25b4f30c286d0ce6f92c551851185448eb86111fad98981ec634c3f681a509e072593cb932065c70fc42c336d81e5cedb269510b",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA1RvG8loiFXVZpcTh1U9OIvitfstKBW7vVIw5FRxfq7M=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "4d45285f55708f7246e7e67be395edeca0f907d943bfd4a46e334731441f89f0c3722f1feaefa7ef80f393c23944f20c23b47e893eaef683765c5436bfe02717",
+          "signed_at": "2025-10-30T08:03:01.945Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-30T08:03:05.427Z",
+      "verification_url": "http://localhost:8080/verify?id=e7aa9303-ecd7-4a76-8aff-d3475577436f"
+    },
+    {
+      "id": "eaebfb88-76cc-496e-a91a-74c1c35f7184",
+      "filename": "khs_1761811528276.docx",
+      "file_path": "E:\\Kripsi program\\documet-template-local\\templates\\output\\khs_1761811528276.docx",
+      "document_type": "khs",
+      "document_name": "KHS (Kartu Hasil Studi)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Ir. Ar. Irnawaty Idrus ST.,MT.,IPM., IAI",
+          "signer_nip": "0928088206",
+          "signature": "82ff9d9f9ae4dc412a02678098eeb6f0d028cd86c88dc79499e397b040e89c422c396e8fa551f744ea2f607e4acb127594b9d5a1d7c225bec4a263c69632b40e",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAxdCZrPxI0qN5ZJ05WaOmz+xzy5wCK6sqzKbXbThoNuw=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "13b5c9f94e2720d7698ae7523e4b0415fbd8e4779bab078c805430183aface1cdbd233adb62a52fc4e23db4c28fa8792a129eab2451e064682de9f7432002ee1",
+          "signed_at": "2025-10-30T08:05:27.245Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        },
+        {
+          "signer_name": "Rizki Yusliana Bakti, S.T., M.T",
+          "signer_nip": "1307 284",
+          "signature": "8139c0b4ab49491dcb0ce4383afd177e913715cdd7a145fb135fd4e93c63c551e6ce3044a799cb702f4ef51e4a452c6f448d03eb37f771470d09988414374b09",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAVIDh/gP5XdOWsCdjqkj+41Jab9oe0T7OGGScaGOPDQc=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "983d68cc6f6404131e3b62da8531d21a55837e0748a9a749126d97077eaa0e6c8e6af79fab8898a953de640c012b23504021310bb3ceae213e8271eea3c1e2d7",
+          "signed_at": "2025-10-30T08:05:27.382Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-30T08:05:28.281Z",
+      "verification_url": "http://localhost:8080/verify?id=eaebfb88-76cc-496e-a91a-74c1c35f7184"
+    },
+    {
+      "id": "de8e61ed-36dd-4dfc-9c23-e4cc084b98ca",
+      "filename": "persetujuan_1761811743637.docx",
+      "file_path": "E:\\Kripsi program\\documet-template-local\\templates\\output\\persetujuan_1761811743637.docx",
+      "document_type": "persetujuan",
+      "document_name": "Persetujuan Hasil",
+      "signatures": [
+        {
+          "signer_name": "Lukman, S.Kom., M.T.",
+          "signer_nip": "0921098306",
+          "signature": "af1ad265d31cffa4df8083414bded9457762cad4c6f1f8240e5dc3a0308c2929dcc9a50c6e8e53573ff61df7b333ad1972d20dae09e755ee7242bbd6b0ca240e",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAwdymMgItj1pD8cxHjkSe4jKYvLdJxFLRbaAlekuA+fs=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "db35e66270dadd415152ed318af453207ba9088419f41e0c45da2e9b86f3a284b4e023c113a1d7f1061af66890dd3d6db16f38710f0edc3ec6668820d95e63e4",
+          "signed_at": "2025-10-30T08:09:00.472Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        },
+        {
+          "signer_name": "Muhyiddin A M Hayat, S.Kom, M.T.",
+          "signer_nip": "0931087901",
+          "signature": "1ce1d934c98a99200f7456acf23d588347f2761a1373c133401ef60fa7e01ae1ab843957a2d78f9a98b5411407f88b63ca863ab9d53ec1181438b64047fe4b0b",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAUR9uX7QdsTHE28DRpqhbGzN/fDeC+/g3tP1m8q1cmeM=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "38c73cd7220c47043e08bbb075500769106348c4a84520e69fd0f0de0670d071c79157f5e6ea19416eeb522111b4aa625f4621d13643951db351f724d33944da",
+          "signed_at": "2025-10-30T08:09:01.704Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        },
+        {
+          "signer_name": "Rizki Yusliana Bakti, S.T., M.T",
+          "signer_nip": "1307 284",
+          "signature": "94f5bbc2c93b3287a7e3d799c8fbca02a5b716a4b3a6250b2b2ba36c91339760c87122f98ef6cd4ac6687cd2d2ecc84d5bc5f023fdf2ba4e46f4b47f80953e07",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAtVAmJSsVBnqUzsNRiUDuTm2Jcl5QUhkskWk+8ZXREH0=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "2dcae0551eef713375e79f4832c24aefad5966cad13fea16d022b5e9ae6a25b463fed3370eda05f34f8e9d3491e75dae56b32c4fcb19b69280c41db6890bc334",
+          "signed_at": "2025-10-30T08:09:01.911Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-10-30T08:09:03.711Z",
+      "verification_url": "http://localhost:8080/verify?id=de8e61ed-36dd-4dfc-9c23-e4cc084b98ca"
+    },
+    {
+      "id": "4553855b-4f53-4e74-a53f-3dd9be507ed1",
+      "filename": "persetujuan_1761979601141.docx",
+      "file_path": "E:\\Kripsi program\\documet-template-local\\templates\\output\\persetujuan_1761979601141.docx",
+      "document_type": "persetujuan",
+      "document_name": "Persetujuan Hasil",
+      "signatures": [
+        {
+          "signer_name": "Lukman, S.Kom., M.T.",
+          "signer_nip": "0928088206",
+          "signature": "f8096e419b4fdd4ef250435fd878ac98aa63576d1f34c6aa031a04dfce9b5ca7d0ccf5c4185a417abaa7382fe009db7619a0b1354ce62f43bb8a59b7dfb90c09",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAMPEOA0j1RyVagz21NRub4qme1zUXwK/BvtttsfvNpwk=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "c2ea29d41409cd64eba372f0419bcae39e732565732e1e981021c270153bee10a880fb788b9e9e523479573a76d989a2ed015b9478034f5f99e230e719fb2a34",
+          "signed_at": "2025-11-01T06:46:40.561Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        },
+        {
+          "signer_name": "Muhyiddin A M Hayat, S.Kom, M.T.",
+          "signer_nip": "0931087901",
+          "signature": "48508028423ce4bc524198175c2b0a7896e73c4665a74abcebefcc9522f74f3e64a0ad369d5c74d1b6de13a38c81538ec5fa40197651d03f52fb180a22a1940e",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEALr2dRyAHAVUHGXfVer9faaoa/Hy9EGtvryQN8M+ieEQ=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "6da81b167f1eab6b7a563e2db4ea2e7ea70145bff871daef16637d580961144c624f4d43d18cec320dedd6242a8d1e1657f89f40b74fe42ade635320782b3dc3",
+          "signed_at": "2025-11-01T06:46:40.759Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        },
+        {
+          "signer_name": "Rizki Yusliana Bakti, S.T., M.T",
+          "signer_nip": "1307 284",
+          "signature": "f145d846f52fde38f535b71aeb11910c7247b52b210687ac0d605e04616502b259a14242f6f0b69d02a19a10a4e957c1d985d888c6b71b96eba895809003ab0a",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAEdw59QQj1yoitUcgUB5p8vJHBi0N/C98clqMNWiy0E4=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "b312605a39928b9649cb31e2928e3d1f08f0998182ef6d627a2fc81c5a276035e3e58eb66edc91c4fd34e7007526e705a36ba273f27c3942bec00b17c895c535",
+          "signed_at": "2025-11-01T06:46:40.840Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-11-01T06:46:41.182Z",
+      "verification_url": "http://localhost:8080/verify?id=4553855b-4f53-4e74-a53f-3dd9be507ed1"
+    },
+    {
+      "id": "6c0ba6aa-2a40-4f5f-abc7-d5719d64ceb3",
+      "filename": "kkp_1761980320615.docx",
+      "file_path": "E:\\Kripsi program\\documet-template-local\\templates\\output\\kkp_1761980320615.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Ir. Ar. Irnawaty Idrus ST.,MT.,IPM., IAI",
+          "signer_nip": "0928088206",
+          "signature": "0b007cb724645030c1cd3b7248e8a8771c4c1c7a24d1d8735728e3db27e6021756b96645cd1988ebbe26f251c434bee7f9c30eb85d73f422c145703139729707",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAAYMg1aC5j16S4eprpdE6BBPj9mce52zwmqmgFhq0/FY=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "7754a5567910d5377a185b5a2a84860feab32034a8e8fa59af7ae6811632490afd34d738b36f0ce717fb15f38de2c3b06a0528d487ff1be461b13363c44c51b7",
+          "signed_at": "2025-11-01T06:58:40.421Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-11-01T06:58:40.642Z",
+      "verification_url": "http://localhost:8080/verify?id=6c0ba6aa-2a40-4f5f-abc7-d5719d64ceb3"
+    },
+    {
+      "id": "24c92631-11a4-4e70-a475-8fc44ef91858",
+      "filename": "kkp_1761985608931.docx",
+      "file_path": "E:\\Kripsi program\\documet-template-local\\templates\\output\\kkp_1761985608931.docx",
+      "document_type": "kkp",
+      "document_name": "KKP (Kerja Praktik)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Ir. Ar. Irnawaty Idrus ST.,MT.,IPM., IAI",
+          "signer_nip": "0928088206",
+          "signature": "d27d6abba70761356ff99a74ec651ac27bd8ede8b276c3c4515615d7d92e9d7ddaec6ff36cb52f618c9fa11b5eb065b49eadd55befa26536dfa854bb0456f103",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA1LFWovCThYi8GVMDHZJRkTG24IJu8g/isLXCSoMuO98=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "71f10344e8a2c51f62310f91f70d1d85863e61c1aa697a87946370705b35a5fa89b5055caaacdad6db7f714d4b5ca781954be94d97446f176d063a1f53a90d74",
+          "signed_at": "2025-11-01T08:26:48.623Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-11-01T08:26:48.972Z",
+      "verification_url": "http://localhost:8080/verify?id=24c92631-11a4-4e70-a475-8fc44ef91858"
+    },
+    {
+      "id": "b406c57e-0c3b-4c66-ae99-ec22c5184d68",
+      "filename": "persetujuan_1761986115391.docx",
+      "file_path": "E:\\Kripsi program\\documet-template-local\\templates\\output\\persetujuan_1761986115391.docx",
+      "document_type": "persetujuan",
+      "document_name": "Persetujuan Hasil",
+      "signatures": [
+        {
+          "signer_name": "Lukman, S.Kom., M.T.",
+          "signer_nip": "0928088206",
+          "signature": "9819d5df5b0468031591afe1f2c5959303e73ef6c98020585920a6040acd73dc9f5576053c1e868ccc99afd324cfb1dd1d4d4f9b45c83f70e842fdc165c2580d",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAaJc2Ehiz1K9aMv4+83iSFEaIXHGa2Q41YipipNw9UzI=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "f115634af561097648df2dfc576a7fad9dcaa68bc85221f4d167ed7c1c8df0e5276633a557e10497c6bc66d9e5631dc5966ee02211de47475f863814c72d2706",
+          "signed_at": "2025-11-01T08:35:15.259Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        },
+        {
+          "signer_name": "Muhyiddin A M Hayat, S.Kom, M.T.",
+          "signer_nip": "0931087901",
+          "signature": "03e2f800e8242bfb3d241eb7f6f191173d6114e28d6f6688b072a375910f9a3a2450fc79589c4076b3d6310073872db50a87b52048a43f8f84896e2e5968c70e",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAUsojEjKkPCpGHGBkrMjsPamjdHWwNTCoYMRFdLbDmAI=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "ec203e8bdeb516e88e171bf129d53b29b182c5fee7442ed092de268c46e41b683292ae81a80b6d9af39d836e77ea695c05dc4587eb09fadf96ce4b6d499ddd46",
+          "signed_at": "2025-11-01T08:35:15.304Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        },
+        {
+          "signer_name": "Rizki Yusliana Bakti, S.T., M.T",
+          "signer_nip": "1307 284",
+          "signature": "b7510863fa85d9c04e98080bf9e8afeb527538d65ef58d7650453a034c908b193e987e2a27d3e7a7740522d6bcadc42908919256de5e83f1822ec55a2417110d",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAU4xSI6Ve0YQ+geCYYPk8gTZk44zdE7piK7P44wINpsA=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "c862a0dc0a206331d8b557bd8513cb5eae3e06048986a33945a8fdf5bd3d3d14cf30d80a14ead06fe54ab729402e1b1d9797ea3fd22303bddcde3c71516953ec",
+          "signed_at": "2025-11-01T08:35:15.322Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-11-01T08:35:15.395Z",
+      "verification_url": "http://localhost:8080/verify?id=b406c57e-0c3b-4c66-ae99-ec22c5184d68"
+    },
+    {
+      "id": "759060cb-8f6f-43a1-8bda-7bc89a5a8d4d",
+      "filename": "khs_1761986439802.docx",
+      "file_path": "E:\\Kripsi program\\documet-template-local\\templates\\output\\khs_1761986439802.docx",
+      "document_type": "khs",
+      "document_name": "KHS (Kartu Hasil Studi)",
+      "signatures": [
+        {
+          "signer_name": "Dr. Ir. Ar. Irnawaty Idrus ST.,MT.,IPM., IAI",
+          "signer_nip": "0928088206",
+          "signature": "ae8df1fdf1e8382c97516fa1b8a604c0e3c040e69d97747dcb94e4f9f49c405b8481f838c89e0a68fec371cbceb8c0db7b2f386400e31853d8125e1c8f7ee006",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAs39Mj18prXImLwOw4SH1t7PiMi6yGHaNayLE0dxvVok=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "8b7cdf366ccb88a11e080ece34020483c5f2903f3ca56143afbec2f5ca6f459e78fef9535bb78bf2e155a4303ba9df00181c9f3df9bd956070c27a27140c1f41",
+          "signed_at": "2025-11-01T08:40:39.707Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        },
+        {
+          "signer_name": "Rizki Yusliana Bakti, S.T., M.T",
+          "signer_nip": "1307 284",
+          "signature": "b1bb0b94b7c6f5cd4f89249ba43f59ed027714e1fb94e8125a5230d20642ec571c965e984bcb28c3b72e65c5db991cb2f728281828d598f8d5568d9e86b0b209",
+          "public_key": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAgVe8wPFcw3o4ZqqflrvgK4xXUWwncii8fQP6utjEfXI=\n-----END PUBLIC KEY-----\n",
+          "algorithm": "Ed25519",
+          "fingerprint": "c3b60d5e73f0693b29a8304354d9e5f857c83c6f9279df2c02997a994c02d24befdea71373b8ee4d810c1ed04abd0766b925966803ede1bd6c6613b3e4963adc",
+          "signed_at": "2025-11-01T08:40:39.748Z",
+          "qr_code_path": "E:\\Kripsi program\\documet-template-local\\templates\\qr-code\\qr-code.png"
+        }
+      ],
+      "notes": "",
+      "timestamp": "2025-11-01T08:40:39.805Z",
+      "verification_url": "http://localhost:8080/verify?id=759060cb-8f6f-43a1-8bda-7bc89a5a8d4d"
+    }
+  ],
+  "config": {
+    "app_name": "Digital Document Signature",
+    "version": "2.0.0",
+    "description": "Document signature system for KKP, Persetujuan Hasil, and KHS"
+  }
+}

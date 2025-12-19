@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Document Signature</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔐</text></svg>"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Inter", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        background-attachment: fixed;
+        min-height: 100vh;
+        padding: 20px;
+      }
+
+      .container {
+        max-width: 900px;
+        margin: 0 auto;
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(10px);
+        border-radius: 20px;
+        box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+        overflow: hidden;
+      }
+
+      .header {
+        background: linear-gradient(
+          135deg,
+          #667eea 0%,
+          #764ba2 50%,
+          #ff7e5f 100%
+        );
+        color: white;
+        padding: 40px;
+        text-align: center;
+      }
+
+      .header h1 {
+        font-size: 2.5rem;
+        margin-bottom: 15px;
+        font-weight: 700;
+      }
+
+      .content {
+        padding: 50px;
+      }
+
+      .info-box {
+        background: #e3f2fd;
+        border-left: 4px solid #2196f3;
+        padding: 20px;
+        margin-bottom: 30px;
+        border-radius: 5px;
+      }
+
+      .doc-type-section {
+        background: #fff3cd;
+        padding: 25px;
+        border-radius: 15px;
+        margin: 30px 0;
+      }
+
+      .doc-type-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 15px;
+        margin-top: 20px;
+      }
+
+      .doc-type-card {
+        background: white;
+        padding: 20px;
+        border-radius: 12px;
+        border: 2px solid #e1e8ed;
+        cursor: pointer;
+        transition: all 0.3s ease;
+      }
+
+      .doc-type-card:hover {
+        border-color: #667eea;
+        transform: translateY(-3px);
+        box-shadow: 0 10px 20px rgba(102, 126, 234, 0.2);
+      }
+
+      .doc-type-card.selected {
+        border-color: #667eea;
+        background: #f0f4ff;
+      }
+
+      .doc-type-card h3 {
+        color: #333;
+        margin-bottom: 10px;
+      }
+
+      .doc-type-card .badge {
+        background: #667eea;
+        color: white;
+        padding: 4px 12px;
+        border-radius: 12px;
+        font-size: 12px;
+        font-weight: 600;
+      }
+
+      .signer-form-item {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        margin-bottom: 15px;
+        border-left: 4px solid #667eea;
+      }
+
+      .signer-form-item h4 {
+        color: #667eea;
+        margin-bottom: 15px;
+      }
+
+      .form-group {
+        margin-bottom: 20px;
+      }
+
+      label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 600;
+        color: #333;
+        font-size: 14px;
+      }
+
+      input,
+      textarea {
+        width: 100%;
+        padding: 12px 16px;
+        border: 2px solid #e1e8ed;
+        border-radius: 8px;
+        font-size: 15px;
+        transition: all 0.3s ease;
+      }
+
+      input:focus,
+      textarea:focus {
+        outline: none;
+        border-color: #667eea;
+        box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.15);
+      }
+
+      .btn {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        border: none;
+        padding: 18px 40px;
+        font-size: 18px;
+        border-radius: 12px;
+        cursor: pointer;
+        width: 100%;
+        transition: all 0.3s ease;
+        font-weight: 700;
+      }
+
+      .btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 15px 35px rgba(102, 126, 234, 0.4);
+      }
+
+      .btn:disabled {
+        background: #ccc;
+        cursor: not-allowed;
+        transform: none;
+      }
+
+      .form-section {
+        display: none;
+        background: #fff3cd;
+        border-left: 4px solid #ffc107;
+        padding: 25px;
+        margin: 30px 0;
+        border-radius: 5px;
+      }
+
+      .form-section.show {
+        display: block;
+      }
+
+      .loading {
+        display: none;
+        text-align: center;
+        padding: 40px;
+      }
+
+      .loading.show {
+        display: block;
+      }
+
+      .spinner {
+        border: 4px solid #f3f3f3;
+        border-top: 4px solid #667eea;
+        border-radius: 50%;
+        width: 50px;
+        height: 50px;
+        animation: spin 1s linear infinite;
+        margin: 0 auto 20px;
+      }
+
+      @keyframes spin {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+
+      .result {
+        margin-top: 30px;
+        padding: 25px;
+        border-radius: 10px;
+        display: none;
+      }
+
+      .result.success {
+        background: #d4edda;
+        border: 1px solid #c3e6cb;
+        color: #155724;
+        display: block;
+      }
+
+      .result.error {
+        background: #f8d7da;
+        border: 1px solid #f5c6cb;
+        color: #721c24;
+        display: block;
+      }
+
+      .actions {
+        display: flex;
+        gap: 10px;
+        margin-top: 20px;
+      }
+
+      .actions a {
+        flex: 1;
+        text-align: center;
+        padding: 12px 20px;
+        text-decoration: none;
+        border-radius: 10px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        color: white;
+      }
+
+      .btn-download {
+        background: #007bff;
+      }
+
+      .btn-verify {
+        background: #28a745;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>🔐 Digital Document Signature</h1>
+        <p>KKP, Persetujuan Hasil & KHS</p>
+      </div>
+
+      <div class="content">
+        <div class="info-box">
+          <h3>ℹ️ Cara Penggunaan</h3>
+          <p>1. Pilih jenis dokumen (KKP, Persetujuan Hasil, atau KHS)</p>
+          <p>2. Isi data penandatangan sesuai jumlah yang diperlukan</p>
+          <p>3. QR Code otomatis ditambahkan untuk setiap penandatangan</p>
+        </div>
+
+        <div class="doc-type-section">
+          <h3>📄 Pilih Jenis Dokumen</h3>
+          <div class="doc-type-grid" id="docTypeGrid">
+            <!-- Will be populated by JS -->
+          </div>
+        </div>
+
+        <form id="signForm" class="form-section">
+          <h3>✍️ Data Penandatangan</h3>
+          <div id="signersContainer" style="margin-top: 20px">
+            <!-- Signers will be added here -->
+          </div>
+
+          <div class="form-group">
+            <label for="notes">Catatan (opsional)</label>
+            <textarea
+              id="notes"
+              name="notes"
+              rows="3"
+              placeholder="Catatan tambahan..."
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn" id="submitBtn">
+            ✍️ Generate & Sign Document
+          </button>
+        </form>
+
+        <div class="loading" id="loading">
+          <div class="spinner"></div>
+          <p>Memproses dokumen dan menambahkan tanda tangan digital...</p>
+        </div>
+
+        <div class="result" id="result"></div>
+      </div>
+    </div>
+
+    <script>
+      let documentTypes = [];
+      let selectedDocType = null;
+
+      // Fetch document types
+      async function loadDocumentTypes() {
+        try {
+          const response = await fetch("/api/document-types");
+          const data = await response.json();
+          documentTypes = data.document_types;
+          renderDocTypes();
+        } catch (error) {
+          console.error("Error loading document types:", error);
+        }
+      }
+
+      function renderDocTypes() {
+        const grid = document.getElementById("docTypeGrid");
+        grid.innerHTML = "";
+
+        documentTypes.forEach((docType) => {
+          const card = document.createElement("div");
+          card.className = "doc-type-card";
+          card.innerHTML = `
+                    <h3>${docType.name}</h3>
+                    <p style="color: #666; font-size: 14px; margin: 10px 0;">
+                        ${docType.signers_count} Penandatangan
+                    </p>
+                    <span class="badge">${docType.signers_count} QR Code</span>
+                `;
+          card.addEventListener("click", () => selectDocType(docType));
+          grid.appendChild(card);
+        });
+      }
+
+      function selectDocType(docType) {
+        selectedDocType = docType;
+
+        // Update UI
+        document.querySelectorAll(".doc-type-card").forEach((card) => {
+          card.classList.remove("selected");
+        });
+        event.currentTarget.classList.add("selected");
+
+        // Show form section
+        document.getElementById("signForm").classList.add("show");
+
+        // Render signers form
+        renderSignersForm(docType);
+      }
+
+      function renderSignersForm(docType) {
+        const container = document.getElementById("signersContainer");
+        container.innerHTML = "";
+
+        docType.signers.forEach((signer, index) => {
+          const signerDiv = document.createElement("div");
+          signerDiv.className = "signer-form-item";
+          signerDiv.innerHTML = `
+                    <h4>👤 ${signer.label}</h4>
+                    <div class="form-group">
+                        <label>Nama Lengkap</label>
+                        <input type="text" 
+                               name="signer_name_${index}" 
+                               value="${signer.default_name}"
+                               placeholder="Masukkan nama lengkap" 
+                               required>
+                    </div>
+                    <div class="form-group" style="margin-bottom: 0;">
+                        <label>NIP/NIDN/NBM</label>
+                        <input type="text" 
+                               name="signer_nip_${index}" 
+                               value="${signer.default_nip}"
+                               placeholder="Masukkan NIP/NIDN/NBM" 
+                               required>
+                    </div>
+                `;
+          container.appendChild(signerDiv);
+        });
+      }
+
+      document
+        .getElementById("signForm")
+        .addEventListener("submit", async (e) => {
+          e.preventDefault();
+
+          if (!selectedDocType) {
+            alert("Silakan pilih jenis dokumen terlebih dahulu");
+            return;
+          }
+
+          const formData = {
+            document_type: selectedDocType.id,
+            signers: [],
+            notes: document.getElementById("notes").value,
+          };
+
+          // Collect signers data
+          for (let i = 0; i < selectedDocType.signers_count; i++) {
+            const name = document.querySelector(
+              `input[name="signer_name_${i}"]`
+            ).value;
+            const nip = document.querySelector(
+              `input[name="signer_nip_${i}"]`
+            ).value;
+
+            if (!name || !nip) {
+              alert(`Data penandatangan ${i + 1} belum lengkap`);
+              return;
+            }
+
+            formData.signers.push({ name, nip });
+          }
+
+          try {
+            document.getElementById("loading").classList.add("show");
+            document.getElementById("result").style.display = "none";
+            document.getElementById("submitBtn").disabled = true;
+
+            const response = await fetch("/api/generate-document", {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json",
+              },
+              body: JSON.stringify(formData),
+            });
+
+            const data = await response.json();
+
+            if (response.ok && data.success) {
+              let signersHtml =
+                '<ul style="margin: 10px 0; padding-left: 20px;">';
+              data.signers.forEach((s) => {
+                signersHtml += `<li>${s.name} - ${s.nip}</li>`;
+              });
+              signersHtml += "</ul>";
+
+              document.getElementById("result").className = "result success";
+              document.getElementById("result").innerHTML = `
+                        <h3>✅ Dokumen Berhasil Ditandatangani!</h3>
+                        <p><strong>Jenis:</strong> ${selectedDocType.name}</p>
+                        <p><strong>File:</strong> ${data.filename}</p>
+                        <p><strong>Penandatangan:</strong></p>
+                        ${signersHtml}
+                        <p><strong>Total QR Codes:</strong> ${data.total_signatures}</p>
+                        <p style="margin-top: 15px; padding: 10px; background: #e3f2fd; border-radius: 5px; font-size: 14px;">
+                            ✨ Setiap penandatangan memiliki keypair EdDSA dan QR Code unik!
+                        </p>
+                        <div class="actions">
+                            <a href="/download/${data.filename}" class="btn-download">📥 Download</a>
+                            <a href="/verify?id=${data.id}" target="_blank" class="btn-verify">🔍 Verifikasi</a>
+                        </div>
+                    `;
+              document.getElementById("result").style.display = "block";
+
+              // Reset
+              document.getElementById("signForm").reset();
+              document.querySelectorAll(".doc-type-card").forEach((card) => {
+                card.classList.remove("selected");
+              });
+              selectedDocType = null;
+              document.getElementById("signForm").classList.remove("show");
+            } else {
+              throw new Error(data.message || "Terjadi kesalahan");
+            }
+          } catch (error) {
+            document.getElementById("result").className = "result error";
+            document.getElementById("result").innerHTML = `
+                    <h3>❌ Gagal Membuat Dokumen</h3>
+                    <p><strong>Error:</strong> ${error.message}</p>
+                `;
+            document.getElementById("result").style.display = "block";
+          } finally {
+            document.getElementById("loading").classList.remove("show");
+            document.getElementById("submitBtn").disabled = false;
+          }
+        });
+
+      // Load document types on page load
+      loadDocumentTypes();
+    </script>
+  </body>
+</html>
